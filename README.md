@@ -110,9 +110,6 @@ python set2/p7/p7_classes.py
 python set2/p8/p8_inheritance.py
 ```
 
-> Note: Update the P6, P7, and P8 commands if the actual filenames are different.
-
----
 
 ## Screenshots (Set 2)
 
