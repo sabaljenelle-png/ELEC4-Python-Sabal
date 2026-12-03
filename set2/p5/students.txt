@@ -1,0 +1,7 @@
+2026-001|Ana Reyes|IV-BSIT C|91.5
+2026-002|Mark Santos|IV-BSIT C|87.25
+2026-003|Lia Cruz|IV-BSIT C|89.0
+2026-004|Noah Garcia|IV-BSIT C|84.75
+2026-005|Mia Flores|IV-BSIT C|93.0
+23-ln-5455|jenelle sabal|bsit-c|95.0
+23-ln-5445|jean s. gamba|bsit-c|88.0
